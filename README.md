@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
-[![owner: zonzonbk88](https://img.shields.io/badge/owner-zonzonbk88-blue)](https://github.com/zonzonbk88)
-[![repo: standup-alibi](https://img.shields.io/badge/repo-standup--alibi-green)](https://github.com/zonzonbk88/standup-alibi)
+[![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/zonzonbk88/standup-alibi/rank.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/zonzonbk88/standup-alibi/reward.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
 
 # Standup Alibi Sprint
 
